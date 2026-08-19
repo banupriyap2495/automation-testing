@@ -1,0 +1,154 @@
+[
+  {
+    "description": "  As an admin, I want to manage company / legal-entity root records so every per-factory record traces back to a valid one.",
+    "elements": [
+      {
+        "description": "",
+        "id": "company-master;edit-an-existing-company's-name",
+        "keyword": "Scenario",
+        "line": 38,
+        "name": "Edit an existing company's name",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 32242381874
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 35211766042
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I am logged in and on the Company Master page",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:14"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 678319749
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "I search for company \"SJP-1\"",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:37"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 444858208
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "I open the company \"SJP-1\"",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:41"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 309624707
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "I update the company name field",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:62"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 436881584
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "I click \"Save changes\"",
+            "match": {
+              "location": "features/step_definitions/common.steps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 30309650334,
+              "error_message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Refresh', { exact: true })\u001b[22m\n\n    at CompanyMasterPage.clickRefresh (/Users/banupriya/Desktop/FloorOS/Pages/MasterData/CompanyMaster_Page.ts:79:64)\n    at CustomWorld.<anonymous> (/Users/banupriya/Desktop/FloorOS/features/step_definitions/companyMaster.steps.ts:71:29)"
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 43,
+            "name": "I refresh the company list",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:70"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "I search for the updated company name",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:66"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 45,
+            "name": "the updated company name should appear in the company results",
+            "match": {
+              "location": "features/step_definitions/companyMaster.steps.ts:95"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 151452207
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@company_master",
+            "line": 37
+          },
+          {
+            "name": "@company_edit",
+            "line": 37
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "company-master",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Company Master",
+    "tags": [],
+    "uri": "features/CompanyMaster.feature"
+  }
+]

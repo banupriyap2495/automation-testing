@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "value": "6b22e5b5-ec03-471a-8c78-e42465604e07",
+      "domain": "dev.flooros.app",
+      "path": "/realms/floorOS-dev/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY",
+      "value": "eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI0YjUwMzcxZS1kMDZmLTRmZWItYWI5Zi1hMWQ2MmFkNzRkYjQifQ.eyJleHAiOjE3ODYzNzM3NjMsImlhdCI6MTc4NjM0NDk2MywianRpIjoiNTdmOTU3NzEtNjVmYi00NDBlLTgwNWMtNzhjMjg3ZGVhMWZhIiwiaXNzIjoiaHR0cHM6Ly9kZXYuZmxvb3Jvcy5hcHA6ODQ0My9yZWFsbXMvZmxvb3JPUy1kZXYiLCJzdWIiOiIyMTc3NTRlZC01YjEzLTQzMGEtYTFmYy1iMzZhMzJlM2YyNDMiLCJ0eXAiOiJTZXJpYWxpemVkLUlEIiwic2lkIjoiNmIyMmU1YjUtZWMwMy00NzFhLThjNzgtZTQyNDY1NjA0ZTA3Iiwic3RhdGVfY2hlY2tlciI6IjNhU1dVcFJ0c3AydEFfMnJ5eEJqZ1NGSXNvZ1FjbkpGbDFUaDk4OGdCencifQ.zuHb5glyttHao-bwhhgweTNZE_Co2UOLXQMLk1EtLW3BnjTjciChK7rc10e5p-3ae0fmORBHFoib6a_uWrKWZQ",
+      "domain": "dev.flooros.app",
+      "path": "/realms/floorOS-dev/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KEYCLOAK_SESSION",
+      "value": "\"floorOS-dev/217754ed-5b13-430a-a1fc-b36a32e3f243/6b22e5b5-ec03-471a-8c78-e42465604e07\"",
+      "domain": "dev.flooros.app",
+      "path": "/realms/floorOS-dev/",
+      "expires": 1786373761.464622,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
